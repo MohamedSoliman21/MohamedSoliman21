@@ -75,7 +75,7 @@ I love bridging the gap between **design and engineering**—turning complex bus
 
 ### 🎮 Arcade & Hangout — Play Against My AI
 
-Take a break and challenge my **Minimax AI** in 6 classic board games right on my portfolio:
+Take a break and challenge my **AI** in 6 classic board games right on my portfolio:
 
 <div align="center">
 
@@ -86,7 +86,7 @@ Take a break and challenge my **Minimax AI** in 6 classic board games right on m
 | 🔴 **Connect Four** | Strategy Drop | [![Play](https://img.shields.io/badge/Play_Now-06B6D4?style=flat-square&logo=gamepad&logoColor=white)](https://www.mohamed-soliman.dev/hangout) |
 | ⚫ **Othello (Reversi)** | Tile Flip | [![Play](https://img.shields.io/badge/Play_Now-06B6D4?style=flat-square&logo=gamepad&logoColor=white)](https://www.mohamed-soliman.dev/hangout) |
 | 👑 **Checkers** | Classic Board | [![Play](https://img.shields.io/badge/Play_Now-06B6D4?style=flat-square&logo=gamepad&logoColor=white)](https://www.mohamed-soliman.dev/hangout) |
-| ♟️ **Chess** | Full Minimax AI | [![Play](https://img.shields.io/badge/Play_Now-06B6D4?style=flat-square&logo=gamepad&logoColor=white)](https://www.mohamed-soliman.dev/hangout) |
+| ♟️ **Chess** | Full AI | [![Play](https://img.shields.io/badge/Play_Now-06B6D4?style=flat-square&logo=gamepad&logoColor=white)](https://www.mohamed-soliman.dev/hangout) |
 
 <a href="https://www.mohamed-soliman.dev/hangout" target="_blank">
   <img src="https://img.shields.io/badge/Enter_the_Hangout_Arena-1E3A8A?style=for-the-badge&logo=vercel&logoColor=white" alt="Enter Hangout Arena" />
