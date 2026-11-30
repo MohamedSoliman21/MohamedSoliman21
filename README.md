@@ -111,7 +111,7 @@ Take a break and challenge my **Minimax AI** in 6 classic board games right on m
 </div>
 
 <div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=MohamedSoliman21&theme=tokyo-night&bg_color=0d1117&color=38bdf8&line=06b6d4&point=ffffff&area=true&hide_border=true" alt="Contribution Graph" />
+  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MohamedSoliman21&theme=tokyonight" alt="Contribution Graph" />
 </div>
 
 <br />
